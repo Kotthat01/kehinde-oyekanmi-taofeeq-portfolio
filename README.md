@@ -17,7 +17,7 @@ Open it through a local server, not by double-clicking the file, so images and r
 
 ## Deploy
 
-Drag this whole folder onto https://app.netlify.com/drop, or connect the folder to a Git repo on Netlify (publish directory is `.`, no build command).
+The live site is connected to the GitHub repository and deploys automatically on every push to `main` through Netlify (publish directory is `.`, no build command). You can also drag this folder onto https://app.netlify.com/drop.
 
 ## Folder map
 
@@ -47,5 +47,5 @@ The JS files are plain scripts that share one scope, so keep their order in `ind
 
 ## Before launch
 
-1. Replace `YOURDOMAIN.com` in `index.html` (3 places) with your real domain.
+1. If you add a custom domain, update the social preview URLs in `index.html`.
 2. In Netlify, turn on form notifications so contact form messages reach your email.
