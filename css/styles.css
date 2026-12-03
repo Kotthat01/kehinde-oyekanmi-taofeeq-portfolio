@@ -600,6 +600,7 @@ h2{font-size:clamp(24px,3.2vw,40px)}
 @media(min-width:860px){.abt-top{grid-template-columns:minmax(0,1fr) 340px!important;align-items:center}.abt-top .abt-l{grid-column:1;grid-row:1}.abt-top .me{grid-column:2;grid-row:1}}
 .ahero .abt-top{margin-bottom:32px}
 @media(min-width:640px){.abt-top{grid-template-columns:minmax(0,1fr) clamp(220px,30vw,340px)!important;gap:32px 48px!important;align-items:center}.abt-top .abt-l{grid-column:1;grid-row:1}.abt-top .me{grid-column:2;grid-row:1;max-width:none}}
+@media(min-width:860px){.ahero .abt-top{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.ahero .abt-top .me{grid-column:1;grid-row:1;aspect-ratio:4/3;max-width:none}.ahero .abt-top .me img{object-position:50% 10%}.ahero .abt-top .abt-l{grid-column:1;grid-row:2}}
 .cs .myrole{max-width:68ch;margin:0;padding-block:16px 0;color:var(--fg)}.cs .myrole .mono{display:block;color:var(--muted);font-size:11px;margin-bottom:4px}
 .cs .basis{display:block;margin-top:6px;color:var(--muted);font-size:12px}
 .cs .fidx{padding-block:20px}.cs .fidx ol{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:1fr}@media(min-width:640px){.cs .fidx ol{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.cs .fidx ol{grid-template-columns:1fr 1fr 1fr}}
