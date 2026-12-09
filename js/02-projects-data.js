@@ -56,7 +56,7 @@ myedvault:{name:'MyEdVault',sub:'A learning platform that gives training organiz
  {h:'Reflection: control and freedom.',p:'Combining structured course delivery with flexible, self-directed access let me balance control with freedom, without adding unnecessary complexity.'}
 ],
  next:'crestplay'},
-crestplay:{name:'Crestplay, learning as a game',sub:'A head-to-head quiz game where learners challenge each other, earn XP and climb the leaderboard.',
+crestplay:{name:'Crestplay, gamifying learning',sub:'A head-to-head quiz game where learners challenge each other, earn XP and climb the leaderboard.',
  role:'I designed the game flow, the XP and level system, and the web and mobile screens.',
  mess:'Learners had no reason to come back and practise.',call:'Losing still pays: every match earns XP, so no one walks away with nothing.',res:'A full XP economy and game flow, designed for web and mobile',
  chips:['Fastest Finger','Invite','Bots','Win or lose','Rematch','XP','Levels','Rank','Stats','Leaderboard','Friends','Avatar'],key:[0,5],layout:'cpl',title:'Crestplay',

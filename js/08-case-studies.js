@@ -50,4 +50,4 @@ function initPipe(){const box=$('#pipe');if(!box)return;
  new IntersectionObserver(es=>{vis=es[0].isIntersecting;clearInterval(timer);if(vis){next();timer=setInterval(next,2400)}},{threshold:.4}).observe(vc);
  setWord()}
 initPipe();
-$('#aroles').innerHTML=STAGES.slice(0,4).map((s,i)=>`<div class="role"><span class="mono">0${i+1}</span><h3>${esc(s.t)}</h3><p>${esc(s.p)}</p><div class="chips">${s.c.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');
+$('#aroles').innerHTML=STAGES.slice(0,4).concat([{t:'AI-assisted product design',p:'I design AI features people can trust: the podcast, voice tutor and quiz in Velarius, and Mentra in MyEdVault. Working as a data annotator showed me how AI systems are trained and where they fail, so I design for those moments, including what happens when the AI cannot answer.',c:['AI feature design','Conversational UI','AI study tools','Handling wrong answers','Data annotation insight']}]).map((s,i)=>`<div class="role"><span class="mono">0${i+1}</span><h3>${esc(s.t)}</h3><p>${esc(s.p)}</p><div class="chips">${s.c.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');

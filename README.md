@@ -17,12 +17,12 @@ Open it through a local server, not by double-clicking the file, so images and r
 
 ## Deploy
 
-The live site is connected to the GitHub repository and deploys automatically on every push to `main` through Netlify (publish directory is `.`, no build command). You can also drag this folder onto https://app.netlify.com/drop.
+Drag this whole folder onto https://app.netlify.com/drop, or connect the folder to a Git repo on Netlify (publish directory is `.`, no build command).
 
 ## Folder map
 
     index.html            page shell, meta tags, header, footer, script order
-    css/styles.css        all styles (design tokens are at the top)
+    css/styles.css      all styles (design tokens are at the top)
     js/01-helpers.js      small helpers
     js/02-projects-data.js   THE CASE STUDY CONTENT: edit text, results and blocks here
     js/03-hero.js         theme toggle, clock, hero headline animation

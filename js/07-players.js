@@ -63,7 +63,7 @@ function initAnim(root){
 const B={who:'',when:''};
 function draft(){const t=$('#stuck').value.trim(),f=$('#from').value.trim();
  const body=`Hi Kehinde,\n\nSomething's stuck: ${t||'[describe what is stuck]'}\nIt's used by: ${B.who||'[who uses it]'}\nTiming: ${B.when||'[when you need it]'}\n\nYou can reach me at ${f||'[your email]'}.\n\nThanks,`;
- $('#pre').textContent=body;$('#send').href='mailto:okehindetaofeeq@gmail.com?subject='+encodeURIComponent('Project enquiry')+'&body='+encodeURIComponent(body);return body}
+ const v=(x,ph)=>x?`<b class="v">${esc(x)}</b>`:`<span class="ph">${ph}</span>`;$('#pfrom').innerHTML=v(f,'your email');$('#pre').innerHTML=`Hi Kehinde,\n\nSomething's stuck: ${v(t,'[describe what is stuck]')}\nIt's used by: ${v(B.who,'[who uses it]')}\nTiming: ${v(B.when,'[when you need it]')}\n\nYou can reach me at ${v(f,'[your email]')}.\n\nThanks,`;$('#send').href='mailto:okehindetaofeeq@gmail.com?subject='+encodeURIComponent('Project enquiry')+'&body='+encodeURIComponent(body);return body}
 $$('.opts').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=!b.classList.contains('on');[...g.children].forEach(x=>x.classList.remove('on'));if(on)b.classList.add('on');B[g.dataset.k]=on?b.textContent:'';draft()}));
 ['#stuck','#from'].forEach(s=>$(s).addEventListener('input',draft));draft();
 $('#copy').addEventListener('click',async()=>{const m=$('#msg');try{await navigator.clipboard.writeText(draft());m.textContent='Copied. Paste it into any email.'}catch(e){const r=document.createRange();r.selectNodeContents($('#pre'));const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Selected. Press copy.'}setTimeout(()=>m.textContent='',2600)});
